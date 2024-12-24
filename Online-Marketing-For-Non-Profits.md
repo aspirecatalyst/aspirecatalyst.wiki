@@ -1,3 +1,0 @@
-Aspire Catalyst specializes in online marketing for non-profits, helping organizations expand their digital presence and amplify their impact. Through tailored strategies like social media campaigns, email marketing, SEO, and content creation, Aspire Catalyst ensures that non-profits can effectively reach and engage their target audiences. With a focus on driving growth and awareness, Aspire Catalyst empowers non-profits to achieve their missions online.
-For more information please visit:
-[https://aspirecatalyst.com/marketing-for-nonprofits/](https://aspirecatalyst.com/marketing-for-nonprofits/)
